@@ -34,8 +34,7 @@
 В приложении есть два модуля, которые взаимодействуют друг с другом -- `Model` и `ViewController`. `ViewController` читает входной поток и занимается отрисовкой игровых объектов (в том числе меню и окно выбора файла), `Model` отвечает за игровую логику. В модуле `Model` есть два компонента -- `AppLogic`, который отвечает за внешнюю игровую логику -- он получает обработанный вход из `ViewController`, преобразует его и передает в `GameCycleLogic` -- компонент, ответственный за внутреннюю игровую логику -- карту, перемещение героя по карте, проверки корректности переходов. Также после каждого хода `AppLogic` "просит" `ViewController` отрисовать игровую карту.
 
 # Диаграмма классов
-[Ссылка на диаграмму](https://github.com/HSE-SE-2019-TEAM-9/roguelike/wiki/classes_roguelike_1_fixes.png)
-![](https://github.com/HSE-SE-2019-TEAM-9/roguelike/wiki/classes_roguelike_1_fixes.png)
+[Ссылка на диаграмму](https://github.com/HSE-SE-2019-TEAM-9/roguelike/wiki/classes_roguelike_1_fixes_2.png)
 ![](https://github.com/HSE-SE-2019-TEAM-9/roguelike/wiki/classes_roguelike_1_fixes_2.png)
 ## Описание процесса в терминах классов.
 ### Старт
